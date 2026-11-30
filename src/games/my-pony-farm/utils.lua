@@ -175,7 +175,7 @@ end
 
 M.getTycoonUpgradeButton = function()
 	local buttons = M.getTycoonButtons()
-	local upgradeButton = buttons and buttons:FindFirstChild("Upgrade")
+	local upgradeButton = buttons and buttons:FindFirstChild("TierUpgrader")
 
 	return upgradeButton
 end
