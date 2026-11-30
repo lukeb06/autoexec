@@ -8,6 +8,12 @@ M.toggleAutoBuy100 = function(value)
 	M.autoBuy100Toggled = value
 end
 
+M.autoBuyUpgradeToggled = false
+
+M.toggleAutoBuyUpgrade = function(value)
+	M.autoBuyUpgradeToggled = value
+end
+
 task.spawn(function()
 	while task.wait() do
 		GameUtils.grabAllDrops()

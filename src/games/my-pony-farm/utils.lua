@@ -173,6 +173,18 @@ M.touchAdd100Button = function()
 	M.touchButton(add100Button)
 end
 
+M.getTycoonUpgradeButton = function()
+	local buttons = M.getTycoonButtons()
+	local upgradeButton = buttons and buttons:FindFirstChild("Upgrade")
+
+	return upgradeButton
+end
+
+M.touchUpgradeButton = function()
+	local upgradeButton = M.getTycoonUpgradeButton()
+	M.touchButton(upgradeButton)
+end
+
 -- workspace.Tycoon.Tycoons.A.Buttons.Cashier.Head
 -- workspace.Tycoon.Tycoons.A.Buttons.Merge.Head
 -- workspace.Tycoon.Tycoons.A.Essentials.Shop.MarketDisplay.SurfaceGui.Frame.MultipleFrame.MultipleText
