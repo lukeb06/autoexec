@@ -14,6 +14,12 @@ M.toggleAutoBuyUpgrade = function(value)
 	M.autoBuyUpgradeToggled = value
 end
 
+M.autoBuyUpgradeSpeedToggled = false
+
+M.toggleAutoBuyUpgradeSpeed = function(value)
+	M.autoBuyUpgradeSpeedToggled = value
+end
+
 task.spawn(function()
 	while task.wait() do
 		GameUtils.grabAllDrops()
@@ -48,6 +54,14 @@ task.spawn(function()
 	while task.wait() do
 		if M.autoBuyUpgradeToggled then
 			GameUtils.touchUpgradeButton()
+		end
+	end
+end)
+
+task.spawn(function()
+	while task.wait() do
+		if M.autoBuyUpgradeSpeedToggled then
+			GameUtils.touchUpgradeSpeedButton()
 		end
 	end
 end)

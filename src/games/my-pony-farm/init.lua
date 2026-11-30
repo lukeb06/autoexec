@@ -17,6 +17,13 @@ local function init()
 		Flag = nil,
 		Callback = Funcs.toggleAutoBuyUpgrade,
 	})
+
+	MPFTab:CreateToggle({
+		Name = "Auto Buy Upgrade Speed",
+		CurrentValue = false,
+		Flag = nil,
+		Callback = Funcs.toggleAutoBuyUpgradeSpeed,
+	})
 end
 
 return init
