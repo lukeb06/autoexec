@@ -44,4 +44,12 @@ task.spawn(function()
 	end
 end)
 
+task.spawn(function()
+	while task.wait() do
+		if M.autoBuyUpgradeToggled then
+			GameUtils.touchUpgradeButton()
+		end
+	end
+end)
+
 return M

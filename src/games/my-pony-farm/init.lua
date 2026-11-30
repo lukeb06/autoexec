@@ -6,7 +6,7 @@ local function init()
 
 	MPFTab:CreateToggle({
 		Name = "Auto Buy 100s",
-		CurrentValue = true,
+		CurrentValue = false,
 		Flag = nil,
 		Callback = Funcs.toggleAutoBuy100,
 	})

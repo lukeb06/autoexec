@@ -742,22 +742,23 @@ function a.F():typeof(__modImpl())local aa=a.cache.F if not aa then aa={c=__modI
 ,ab=a.F(),{}ab.autoBuy100Toggled=false ab.toggleAutoBuy100=function(ac)ab.autoBuy100Toggled=ac end ab.autoBuyUpgradeToggled=false ab.toggleAutoBuyUpgrade=
 function(ac)ab.autoBuyUpgradeToggled=ac end task.spawn(function()while task.wait()do aa.grabAllDrops()end end)task.spawn(function()while task.wait()do local ac=
 aa.getMult()if ac>1.9 then aa.touchDepositButton()end end end)task.spawn(function()while task.wait()do aa.touchCollectButton()end end)task.spawn(function()while
-task.wait()do if ab.autoBuy100Toggled then aa.touchAdd100Button()end end end)return ab end function a.G():typeof(__modImpl())local aa=a.cache.G if not aa then
-aa={c=__modImpl()}a.cache.G=aa end return aa.c end end do local function __modImpl()local function init()local aa,ab=a.f(),a.G()local ac=aa.Window:CreateTab(
-'My Pony Farm','gamepad-2')ac:CreateToggle{Name='Auto Buy 100s',CurrentValue=true,Flag=nil,Callback=ab.toggleAutoBuy100}ac:CreateToggle{Name='Auto Buy Upgrade',
-CurrentValue=false,Flag=nil,Callback=ab.toggleAutoBuyUpgrade}end return init end function a.H():typeof(__modImpl())local aa=a.cache.H if not aa then aa={c=
-__modImpl()}a.cache.H=aa end return aa.c end end do local function __modImpl()for aa,ab in pairs{{a.i(),7585283196},{a.l(),10148749921},{a.n(),372226183},{a.p()
-,10141757860},{a.r(),93740418},{a.u(),7008097940},{a.w(),66654135},{a.y(),1003981402},{a.A(),7785400752},{a.D(),73885730},{a.E(),9837612476},{a.H(),10768419228}
-}do if game.GameId==ab[2]then task.spawn(ab[1])break end end return true end function a.I():typeof(__modImpl())local aa=a.cache.I if not aa then aa={c=
-__modImpl()}a.cache.I=aa end return aa.c end end do local function __modImpl()local aa,ab=a.f(),{}local ac=aa.Window:CreateTab('Externals','telescope')ac:
-CreateSection'Dex'ab.dex_injected=false ab.iy_injected=false ab.rs_injected=false ac:CreateButton{Name='Inject Dex',Callback=function()if ab.dex_injected then
-return end ab.dex_injected=true task.spawn(function()loadstring(game:HttpGet[[https://github.com/AZYsGithub/DexPlusPlus/releases/latest/download/out.lua]])()end
-)end}ab.DexToggle=ac:CreateToggle{Name='Load Dex on Startup',CurrentValue=false,Flag='LoadDexOnStartup',Callback=function(ae)end}ac:CreateSection
-'Infinite Yield'ac:CreateButton{Name='Inject IY',Callback=function()if ab.iy_injected then return end ab.iy_injected=true task.spawn(function()loadstring(game:
-HttpGet[[https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source]])()end)end}ab.IYToggle=ac:CreateToggle{Name='Load IY on Startup',CurrentValue=
-false,Flag='LoadIYOnStartup',Callback=function(af)end}ac:CreateSection'Cobalt Spy'ac:CreateButton{Name='Inject Cobalt Spy',Callback=function()if ab.rs_injected
-then return end ab.rs_injected=true task.spawn(function()loadstring(game:HttpGet[[https://github.com/notpoiu/cobalt/releases/latest/download/Cobalt.luau]])()end
-)end}ab.RSToggle=ac:CreateToggle{Name='Load Cobalt on Startup',CurrentValue=false,Flag='LoadRSOnStartup',Callback=function(ag)end}return ab end function a.J():
+task.wait()do if ab.autoBuy100Toggled then aa.touchAdd100Button()end end end)task.spawn(function()while task.wait()do if ab.autoBuyUpgradeToggled then aa.
+touchUpgradeButton()end end end)return ab end function a.G():typeof(__modImpl())local aa=a.cache.G if not aa then aa={c=__modImpl()}a.cache.G=aa end return aa.c
+end end do local function __modImpl()local function init()local aa,ab=a.f(),a.G()local ac=aa.Window:CreateTab('My Pony Farm','gamepad-2')ac:CreateToggle{Name=
+'Auto Buy 100s',CurrentValue=false,Flag=nil,Callback=ab.toggleAutoBuy100}ac:CreateToggle{Name='Auto Buy Upgrade',CurrentValue=false,Flag=nil,Callback=ab.
+toggleAutoBuyUpgrade}end return init end function a.H():typeof(__modImpl())local aa=a.cache.H if not aa then aa={c=__modImpl()}a.cache.H=aa end return aa.c end
+end do local function __modImpl()for aa,ab in pairs{{a.i(),7585283196},{a.l(),10148749921},{a.n(),372226183},{a.p(),10141757860},{a.r(),93740418},{a.u(),
+7008097940},{a.w(),66654135},{a.y(),1003981402},{a.A(),7785400752},{a.D(),73885730},{a.E(),9837612476},{a.H(),10768419228}}do if game.GameId==ab[2]then task.
+spawn(ab[1])break end end return true end function a.I():typeof(__modImpl())local aa=a.cache.I if not aa then aa={c=__modImpl()}a.cache.I=aa end return aa.c end
+end do local function __modImpl()local aa,ab=a.f(),{}local ac=aa.Window:CreateTab('Externals','telescope')ac:CreateSection'Dex'ab.dex_injected=false ab.
+iy_injected=false ab.rs_injected=false ac:CreateButton{Name='Inject Dex',Callback=function()if ab.dex_injected then return end ab.dex_injected=true task.spawn(
+function()loadstring(game:HttpGet[[https://github.com/AZYsGithub/DexPlusPlus/releases/latest/download/out.lua]])()end)end}ab.DexToggle=ac:CreateToggle{Name=
+'Load Dex on Startup',CurrentValue=false,Flag='LoadDexOnStartup',Callback=function(ae)end}ac:CreateSection'Infinite Yield'ac:CreateButton{Name='Inject IY',
+Callback=function()if ab.iy_injected then return end ab.iy_injected=true task.spawn(function()loadstring(game:HttpGet
+[[https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source]])()end)end}ab.IYToggle=ac:CreateToggle{Name='Load IY on Startup',CurrentValue=false,Flag
+='LoadIYOnStartup',Callback=function(af)end}ac:CreateSection'Cobalt Spy'ac:CreateButton{Name='Inject Cobalt Spy',Callback=function()if ab.rs_injected then
+return end ab.rs_injected=true task.spawn(function()loadstring(game:HttpGet[[https://github.com/notpoiu/cobalt/releases/latest/download/Cobalt.luau]])()end)end}
+ab.RSToggle=ac:CreateToggle{Name='Load Cobalt on Startup',CurrentValue=false,Flag='LoadRSOnStartup',Callback=function(ag)end}return ab end function a.J():
 typeof(__modImpl())local aa=a.cache.J if not aa then aa={c=__modImpl()}a.cache.J=aa end return aa.c end end do local function __modImpl()local aa,ab=a.f(),a.c()
 local ac,ad=aa.Window:CreateTab'Emotes',{{Name='Take The L',Id=93090980853782},{Name='UFO',Id=120449791578755},{Name='Fake Dead',Id=73689381418785},{Name=
 '67 Body',Id=82296043272517},{Name='Obby Head',Id=122814100170962},{Name='Floating',Id=131950236025472},{Name='Katseye',Id=100829635809504},{Name=
