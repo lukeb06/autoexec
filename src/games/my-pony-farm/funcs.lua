@@ -30,7 +30,7 @@ task.spawn(function()
 	while task.wait() do
 		local mult = GameUtils.getMult()
 
-		if mult > 1.9 then
+		if mult > 1.95 then
 			GameUtils.touchDepositButton()
 		end
 	end

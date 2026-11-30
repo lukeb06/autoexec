@@ -743,7 +743,7 @@ getTycoonUpgradeSpeedButton=function()local ac=ab.getTycoonButtons()local ad=ac 
 __modImpl()}a.cache.F=aa end return aa.c end end do local function __modImpl()local aa,ab=a.F(),{}ab.autoBuy100Toggled=false ab.toggleAutoBuy100=function(ac)ab.
 autoBuy100Toggled=ac end ab.autoBuyUpgradeToggled=false ab.toggleAutoBuyUpgrade=function(ac)ab.autoBuyUpgradeToggled=ac end ab.autoBuyUpgradeSpeedToggled=false
 ab.toggleAutoBuyUpgradeSpeed=function(ac)ab.autoBuyUpgradeSpeedToggled=ac end task.spawn(function()while task.wait()do aa.grabAllDrops()end end)task.spawn(
-function()while task.wait()do local ac=aa.getMult()if ac>1.9 then aa.touchDepositButton()end end end)task.spawn(function()while task.wait()do aa.
+function()while task.wait()do local ac=aa.getMult()if ac>1.95 then aa.touchDepositButton()end end end)task.spawn(function()while task.wait()do aa.
 touchCollectButton()end end)task.spawn(function()while task.wait()do if ab.autoBuy100Toggled then aa.touchAdd100Button()end end end)task.spawn(function()while
 task.wait()do if ab.autoBuyUpgradeToggled then aa.touchUpgradeButton()end end end)task.spawn(function()while task.wait()do if ab.autoBuyUpgradeSpeedToggled then
 aa.touchUpgradeSpeedButton()end end end)return ab end function a.G():typeof(__modImpl())local aa=a.cache.G if not aa then aa={c=__modImpl()}a.cache.G=aa end
